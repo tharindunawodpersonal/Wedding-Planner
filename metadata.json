@@ -1,0 +1,8 @@
+{
+  "name": "Wedding Planner",
+  "description": "An elegant adaptive wedding planner app with budget tracking, timeline scheduling, and data importing/export capability.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
